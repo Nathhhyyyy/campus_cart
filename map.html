@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Campus Map — CampusMart</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header><a class="logo" href="index.html">🛍️ CampusMart</a><span class="sp"></span><a class="btn" href="index.html">Shop</a><a class="btn" href="dashboard.html">Sell</a><a class="btn" href="admin.html">Admin</a></header>
+<main>
+<div class="map-container">
+  <div class="map-sidebar">
+    <h2>Campus Map</h2>
+    <div class="gate-selector">
+      <label>Starting from:</label>
+      <select id="gateSelect">
+        <option value="main">Main Gate</option>
+        <option value="side">Side Gate</option>
+        <option value="back">Back Gate</option>
+      </select>
+    </div>
+    <div id="directions"><p class="s">Select a business to see directions</p></div>
+    <div id="bizList"></div>
+  </div>
+  <div class="map-wrapper">
+    <svg id="campusMap" viewBox="0 0 600 720"></svg>
+  </div>
+</div>
+</main>
+<div id="toast"></div>
+<script src="js/common.js"></script><script src="js/map.js"></script></body></html>
